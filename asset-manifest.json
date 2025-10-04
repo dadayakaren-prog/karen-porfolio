@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/emmannepenas/my-portfolio.git/static/css/main.7685a414.css",
+    "main.js": "/emmannepenas/my-portfolio.git/static/js/main.731b2868.js",
+    "static/media/profile.jpg": "/emmannepenas/my-portfolio.git/static/media/profile.f54c42a90259211e4a13.jpg",
+    "index.html": "/emmannepenas/my-portfolio.git/index.html",
+    "main.7685a414.css.map": "/emmannepenas/my-portfolio.git/static/css/main.7685a414.css.map",
+    "main.731b2868.js.map": "/emmannepenas/my-portfolio.git/static/js/main.731b2868.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7685a414.css",
+    "static/js/main.731b2868.js"
+  ]
+}
